@@ -1,0 +1,25 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Build output (root) ###
+/target/
+
+### Local env & secrets ###
+.env
+.env.*
+!.env.example
+application-local.yaml
+application-local.yml
+
+### VS Code ###
+.vscode/*
+!.vscode/extensions.json
+
+### OS & Logs ###
+.DS_Store
+Thumbs.db
+*.log
