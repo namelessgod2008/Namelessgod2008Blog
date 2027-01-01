@@ -27,7 +27,7 @@ public class ArticleController {
           return articleMapper.selectById(id);
     };
 
-    @PostMapping
+    @PostMapping("/api/admin/articles")
     public Article create(@RequestBody Article article){
         article.setId(null);
         article.setCreatedAt(LocalDateTime.now());
@@ -35,7 +35,7 @@ public class ArticleController {
         return article;
     };
 
-    @DeleteMapping("/{id}")
+    @DeleteMapping("/api/admin/articles/{id}")
     public int delete(@PathVariable Long id){
         return articleMapper.deleteById(id);
     };

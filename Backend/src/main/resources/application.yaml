@@ -6,3 +6,10 @@ spring:
     username: root
     password: ${DB_PASSWORD:xuzhaoxuan0203}
     driver-class-name: com.mysql.cj.jdbc.Driver
+  blog:
+    jwt:
+      secret: replace-with-a-long-random-secret-key-at-least-32-bytes
+      expire-hours: 24
+    admin:
+      username: admin
+      password-hash: ${ADMIN_PASSWORD_HASH:$2a$10$AtcudW.RMf6K2zrlHIF2fe2cYCInp.nLEil2ZsOsLtlRfymilox3K}
